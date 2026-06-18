@@ -152,7 +152,7 @@ export default function TodoCard() {
               type="text"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              placeholder="wu"
+              placeholder="Title"
               className="w-full px-4 py-2.5 bg-[#172554]/20 border border-slate-800 rounded-xl outline-none text-sm focus:border-blue-500/50"
             />
           </div>
@@ -212,7 +212,6 @@ export default function TodoCard() {
         <TodoTable
           tasks={filteredTasks}
           setTasks={setTasks}
-          loading={loading}
           onRefresh={fetchTasks}
         />
       </div>
